@@ -1,0 +1,6 @@
+Name: Erinson Opemipooluwa Morenikeji
+Matric Number: 22CD032137
+Machine Learning Algorithm: Logistic Regression
+Model Persistence Method: Joblib
+Live URL:==> https://breast-cancer-prediction-project-lqwz.onrender.com
+GitHub Repo:https://github.com/Opemipooluwa/Breast_Cancer_Prediction_Project/tree/main/BreastCancer_Project_ErinsonOpemipooluwa_22CD032137
